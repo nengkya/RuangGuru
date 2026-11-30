@@ -1,0 +1,21 @@
+Integer; signed integer (negative integer), 0 (null), unsigned integer (positive integer)
+
+
+Integer line:
+-+----+----+----+----+----+----+----+----+----+----+----+----+----+-
+ |    |    |    |    |    |    |    |    |    |    |    |    |    |
+-6   -5   -4   -3   -2   -1    0    1    2    3    4    5    6    7
+
+
+PEMDAS (Parentheis, Exponent, Multiplication, Division, Addition, Subtraction)
+
+
+Fundamental properties of algebra
+
+- Commutative: changing the order of terms does not change the sum or product
+
+  Addition: a + b = b + a
+  Multiplication: ab = ba
+  Does not hold for subtraction or division
+
+- 
