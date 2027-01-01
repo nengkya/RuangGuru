@@ -1,0 +1,6 @@
+parentheis          bracket
+exponent            order
+multiplication      division
+division            multiplication
+addition            addition
+subtraction         substraction
